@@ -1,0 +1,23 @@
+﻿# Dependencies
+node_modules/
+
+# Expo / React Native
+.expo/
+.expo-shared/
+dist/
+web-build/
+android/app/build/
+ios/build/
+
+# Bundles / artifacts
+*.apk
+*.aab
+
+# Env / local
+.env
+.env.*
+!.env.example
+
+# OS junk
+.DS_Store
+Thumbs.db

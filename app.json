@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "mehran.abd-app",
+    "slug": "mehran-abd-app",
+    "version": "1.0.0",
+    "scheme": "mehranabdapp",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+
+    "ios": {
+      "supportsTablet": true
+    },
+
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#222831"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.mehran.abdapp"
+    },
+
+    "androidStatusBar": {
+      "backgroundColor": "#222831",
+      "barStyle": "light-content",
+      "translucent": false
+    },
+
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#222831"
+        }
+      ]
+    ],
+
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
